@@ -134,3 +134,7 @@ kopieren nach jetson: /home/hanna/git/radioml-transformer/data/GOLD_XYZ_OSC.0001
 - Radioml: Configs trainieren 
 - Radioml: erste Experimente starten
 - radioml quantisiert, qonnx teilen (exp name)
+
+Quantisierte Radioml Modelle:
+config 3 int8 (6 layers): e84ea4c8cc3001f239cffa334e4bcbd355df6188, ci-166845-652617
+config 2 int8 (3 layers): fb5ed3aead4f08e6839a28132976e07d69e9f6eb, ci-166324-650885
