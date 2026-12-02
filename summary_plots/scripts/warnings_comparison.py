@@ -12,7 +12,7 @@ import matplotlib.pyplot as plt
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 DATA_ROOT = PROJECT_ROOT / "data_for_plots"
-OUTPUT_PATH = PROJECT_ROOT / "outputs" / "vision_base_warnings" / "throughput_warnings_comparison_30w.png"
+OUTPUT_PATH = PROJECT_ROOT / "outputs" / "vision" / "vision_base_warnings" / "throughput_warnings_comparison_30w.png"
 
 RUNS = {
 	"with warnings": DATA_ROOT / "base",

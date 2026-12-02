@@ -8,7 +8,8 @@ import matplotlib.pyplot as plt
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 DATA_ROOT = PROJECT_ROOT / "data_for_plots"
 DEFAULT_INPUT_DIR = DATA_ROOT / "base4" / "int8"
-DEFAULT_OUTPUT_ROOT = PROJECT_ROOT / "outputs"
+OUTPUTS_ROOT = PROJECT_ROOT / "outputs"
+DEFAULT_OUTPUT_ROOT = OUTPUTS_ROOT / "vision"
 MODEL_COMPARISON_OUTPUT_DIR = DEFAULT_OUTPUT_ROOT / "model_comparison"
 POWER_MODES = ("15w", "30w", "50w")
 MODELS = ("base", "base2", "base4")
@@ -18,25 +19,25 @@ OUTPUT_PREFIX = "vision_"
 # TensorRT vs. ONNX Runtime pairs for --quant-comparison (only pairs with data are plotted).
 QUANT_COMPARISON_PAIRS = (("int8", "ort_int8"), ("fp16", "ort_fp16"), ("fp32", "ort_fp32"))
 
-# Settings per task. vision keeps the original layout (data_for_plots/<model>/<mode>,
-# outputs/vision_<model>_<mode>); the other tasks live in their own sub folders
-# (data_for_plots/<task>/<model>/<mode> -> outputs/<task>/<task>_<model>_<mode>).
+# Settings per task. vision keeps the original data layout (data_for_plots/<model>/<mode>);
+# the other tasks keep their data in sub folders (data_for_plots/<task>/<model>/<mode>).
+# Every task writes to its own output folder: outputs/<task>/<task>_<model>_<mode>.
 TASKS = {
     "vision": {
         "data_root": DATA_ROOT,
-        "output_root": DEFAULT_OUTPUT_ROOT,
+        "output_root": OUTPUTS_ROOT / "vision",
         "models": MODELS,
         "quant_modes": QUANT_MODES,
     },
     "language": {
         "data_root": DATA_ROOT / "language",
-        "output_root": DEFAULT_OUTPUT_ROOT / "language",
+        "output_root": OUTPUTS_ROOT / "language",
         "models": ("config1", "config2", "config3"),
         "quant_modes": ("int8", "ort_int8", "fp16", "ort_fp16", "fp32", "ort_fp32"),
     },
     "radioml": {
         "data_root": DATA_ROOT / "radioml",
-        "output_root": DEFAULT_OUTPUT_ROOT / "radioml",
+        "output_root": OUTPUTS_ROOT / "radioml",
         "models": (),  # fill in once radioml data is acquired
         "quant_modes": ("int8", "ort_int8", "fp16", "ort_fp16", "fp32", "ort_fp32"),
     },
@@ -71,41 +72,41 @@ class RawDefaultsHelpFormatter(argparse.RawDescriptionHelpFormatter, argparse.Ar
 CLI_REFERENCE = """Plot modes
     Default throughput plot
         Reads throughput_*w.json files from --input-dir or explicit --mode mappings.
-        Writes to summary_plots/outputs/<input-folder>/throughput_power_modes_comparison.png when --output is omitted.
+        Writes to summary_plots/outputs/<task>/<input-folder>/throughput_power_modes_comparison.png when --output is omitted.
 
     --latency-throughput
         Reads latency_throughput_*w.json files from --input-dir or explicit --mode mappings.
-        Writes to summary_plots/outputs/<input-folder>/latency_throughput_power_modes_comparison_logxy.png when --output is omitted.
+        Writes to summary_plots/outputs/<task>/<input-folder>/latency_throughput_power_modes_comparison_logxy.png when --output is omitted.
 
     --latency-throughput-summary
         Reads latency_throughput_*w.json files of every model that has data for the mode of --input-dir.
-        Writes to summary_plots/outputs/model_comparison/latency_throughput_model_comparison_<mode>_logxy.png.
+        Writes to summary_plots/outputs/<task>/model_comparison/latency_throughput_model_comparison_<mode>_logxy.png.
 
     --combined-vision-models
         Generates the throughput comparison across all models (of the task) for the mode of --input-dir.
-        Writes to summary_plots/outputs/model_comparison/throughput_model_comparison_<mode>.png.
+        Writes to summary_plots/outputs/<task>/model_comparison/throughput_model_comparison_<mode>.png.
 
     --latency-one-model
         Reads latency_*w.json files from --input-dir or explicit --mode mappings.
-        Writes to summary_plots/outputs/<input-folder>/latency_power_modes_comparison.png when --output is omitted.
+        Writes to summary_plots/outputs/<task>/<input-folder>/latency_power_modes_comparison.png when --output is omitted.
 
     --latency-summary
         Generates the latency comparison across all models for the mode of --input-dir.
-        Writes to summary_plots/outputs/model_comparison/latency_model_comparison_<mode>.png.
+        Writes to summary_plots/outputs/<task>/model_comparison/latency_model_comparison_<mode>.png.
 
     --quant-comparison
         Generates all three plots comparing TensorRT against ONNX Runtime (int8/ort_int8, fp16/ort_fp16,
         fp32/ort_fp32; only pairs with data) for the model of --input-dir.
-        Writes to summary_plots/outputs/vision_<model>_int8_ort_int8/*_quant_modes_comparison*.png.
+        Writes to summary_plots/outputs/vision/vision_<model>_int8_ort_int8/*_quant_modes_comparison*.png.
 
     --quant-modes
         Generates all three plots once per power mode, comparing int8, ort_int8, fp16 and fp32
         for the model of --input-dir.
-        Writes to summary_plots/outputs/vision_<model>_quantmodes/*_quant_modes_comparison_<power>*.png.
+        Writes to summary_plots/outputs/vision/vision_<model>_quantmodes/*_quant_modes_comparison_<power>*.png.
 
 Tasks
     The task is inferred from --input-dir (or set with --task):
-        vision    data_for_plots/<model>/<mode>           -> outputs/vision_<model>_<mode>/
+        vision    data_for_plots/<model>/<mode>           -> outputs/vision/vision_<model>_<mode>/
         language  data_for_plots/language/<model>/<mode>  -> outputs/language/language_<model>_<mode>/
         radioml   data_for_plots/radioml/<model>/<mode>   -> outputs/radioml/radioml_<model>_<mode>/
     Model comparisons go to <output root>/model_comparison/.

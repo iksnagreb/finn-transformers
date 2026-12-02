@@ -154,7 +154,8 @@ EXPERIMENTS = {
 	"ci-162879-639495": {"task": "language", "model": "config3", "power": "15w", "mode": ("fp32", "ort_fp32")},
 	"ci-163023-639937": {"task": "language", "model": "config3", "power": "30w", "mode": ("fp32", "ort_fp32")},
 	"ci-162858-639386": {"task": "language", "model": "config3", "power": "50w", "mode": ("fp32", "ort_fp32")},
-	# config3 int8 15w: still running
+	# config3 int8, num_layers=6, num_heads=12, emb_dim=768
+	"ci-164960-646729": {"task": "language", "model": "config3", "power": "15w", "mode": ("int8", "ort_int8")},
 	"ci-164911-646442": {"task": "language", "model": "config3", "power": "30w", "mode": ("int8", "ort_int8")},
 	"ci-164944-646619": {"task": "language", "model": "config3", "power": "50w", "mode": ("int8", "ort_int8")},
 }
