@@ -96,19 +96,19 @@ outputs/radioml/plot/INT8/energy_consumption.json
 
 ## Config 3
 
-### FP16
+### FP16 (trained)
 
 | Power Mode | Experiment-ID |
 |---|---|
-| 15 W | `running` |
+| 15 W | `ci-167056-653468` |
 | 30 W | `ci-166984-653129` |
 | 50 W | `ci-167013-653291` |
 
-### FP32 
+### FP32 (trained)
 
 | Power Mode | Experiment-ID |
 |---|---|
-| 15 W | `running` |
+| 15 W | `ci-167036-653377` |
 | 30 W | `ci-166945-652963` |
 | 50 W | `ci-167015-653294` |
 
