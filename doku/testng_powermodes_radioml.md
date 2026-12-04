@@ -50,7 +50,7 @@ outputs/radioml/plot/INT8/energy_consumption.json
 |---|---|
 | 15 W | `ci-167184-653876` |
 | 30 W | `ci-167342-654690` |
-| 50 W | `TODO` |
+| 50 W | `ci-167617-655633` |
 
 ### FP32
 
@@ -58,7 +58,7 @@ outputs/radioml/plot/INT8/energy_consumption.json
 |---|---|
 | 15 W | `ci-167207-653944` |
 | 30 W | `ci-167367-654772` |
-| 50 W | `TODO` |
+| 50 W | `ci-167615-655629` |
 
 ### INT8
 
