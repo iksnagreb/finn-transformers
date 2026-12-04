@@ -48,16 +48,16 @@ outputs/radioml/plot/INT8/energy_consumption.json
 
 | Power Mode | Experiment-ID |
 |---|---|
-| 15 W | `running` |
-| 30 W | `TODO` |
+| 15 W | `ci-167184-653876` |
+| 30 W | `ci-167342-654690` |
 | 50 W | `TODO` |
 
 ### FP32
 
 | Power Mode | Experiment-ID |
 |---|---|
-| 15 W | `running` |
-| 30 W | `TODO` |
+| 15 W | `ci-167207-653944` |
+| 30 W | `ci-167367-654772` |
 | 50 W | `TODO` |
 
 ### INT8
@@ -119,3 +119,11 @@ outputs/radioml/plot/INT8/energy_consumption.json
 | 15 W | `ci-166769-652327 ` |
 | 30 W | `ci-166845-652617` |
 | 50 W | `ci-166783-652365` |
+
+
+
+- shared weights & individual layers
+- 4bit variante (und 2,3,5,6,7), kleine modelle -> 0.78 accuracy
+- conformer, andere blocks & convolutions, mlps
+- Qonnx exportieren, testen mit jetson
+- emb & cls mehr bits, dazwischen weniger
