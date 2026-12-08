@@ -66,7 +66,7 @@ outputs/radioml/plot/INT8/energy_consumption.json
 |---|---|
 | 15 W | `TODO` |
 | 30 W | `TODO` |
-| 50 W | `TODO` |
+| 50 W | `ci-167746-656233` |
 
 ## Config 2 
 
