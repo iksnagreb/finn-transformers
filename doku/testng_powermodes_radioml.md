@@ -64,9 +64,9 @@ outputs/radioml/plot/INT8/energy_consumption.json
 
 | Power Mode | Experiment-ID |
 |---|---|
-| 15 W | `TODO` |
+| 15 W | `ci-168407-658804` |
 | 30 W | `ci-168426-658873` |
-| 50 W | `TODO` |
+| 50 W | `ci-167746-656233` |
 
 ## Config 2 
 
