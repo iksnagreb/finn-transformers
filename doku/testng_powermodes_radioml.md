@@ -122,8 +122,3 @@ outputs/radioml/plot/INT8/energy_consumption.json
 
 
 
-- shared weights & individual layers
-- 4bit variante (und 2,3,5,6,7), kleine modelle -> 0.78 accuracy
-- conformer, andere blocks & convolutions, mlps
-- Qonnx exportieren, testen mit jetson
-- emb & cls mehr bits, dazwischen weniger

@@ -188,12 +188,18 @@ if __name__ == "__main__":
         f"_L{cfg['num_layers']}_E{cfg['emb_dim']}_H{cfg['num_heads']}"
         f"_share{int(cfg.get('share_weights', True))}"
         f"_norm{int(cfg.get('share_norm', True))}"
+        f"_X{cfg['expansion_dim']}"
         f"_bits{cfg.get('bits')}"
+        f"_{params.get('tag', 'notag')}"
     )
+    # TensorBoard root directory: Can be overwritten via TB_LOGDIR, e.g., to an
+    # absolute path so runs from DVC queue experiments (which run in temporary
+    # copies of the repository) do not get deleted after each experiment
+    tb_root = os.environ.get("TB_LOGDIR", "outputs/radioml/tensorboard")
     # Pass the model and the training configuration to the training loop
     model, optimizer, loss, lr = train(
         model, dataset=params["dataset"], **params["train"],
-        tensorboard_log_dir=os.path.join("outputs/radioml/tensorboard", run_name)
+        tensorboard_log_dir=os.path.join(tb_root, run_name)
     )
     # Create the output directory if it does not already exist
     os.makedirs("outputs/radioml", exist_ok=True)

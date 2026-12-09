@@ -41,8 +41,8 @@ stages:
       size: 10710
     - path: radioml/train.py
       hash: md5
-      md5: 844032fd44c353a5d2fa7c0d4c486c51
-      size: 10089
+      md5: 4d75a8543afa9452b4cb11e3b91750f2
+      size: 10449
     - path: utils.py
       hash: md5
       md5: 750a14e619ab121477a341d90669b078
@@ -100,10 +100,10 @@ stages:
             encoding: learned
             bits: 8
           configuration: original
-          num_layers: 1
+          num_layers: 2
           share_weights: true
           share_norm: false
-          num_heads: 3
+          num_heads: 2
           emb_dim: 96
           expansion_dim: 384
           bits: 8
@@ -113,7 +113,7 @@ stages:
           norm_placement: pre-norm
           dropout: 0.1
         seed: 12
-        tag: quantized
+        tag: sweep1
         train:
           epochs: 60
           batch_size: 512
@@ -139,19 +139,19 @@ stages:
     outs:
     - path: outputs/radioml/loss.yaml
       hash: md5
-      md5: fac583de0ccfc97278a98b5de8d2edf4
-      size: 3317
+      md5: 797f9df611c4bb0c4953e4335b8fc7ff
+      size: 3325
     - path: outputs/radioml/lr.yaml
       hash: md5
-      md5: 30e62586fe5a857e9a62be03b2a90c9b
-      size: 1084
+      md5: 5d5ca52f74da94e5ec55e54b8cc70ced
+      size: 1091
     - path: outputs/radioml/model.pt
       hash: md5
-      md5: 6931dea8147f89f87af4e2a76686f83d
-      size: 580816
+      md5: 81b92a6208f393f9eee8552247f8eef6
+      size: 640818
     - path: outputs/radioml/optimizer.pt
       hash: md5
-      md5: 9372a6e6c9dafb6816caf5d5716604bb
+      md5: 1ebc1594841ba37ea9d4bb112450ca96
       size: 1005575
   eval:
     cmd: PARTITION=gpu_h100 bash run.sh python -m radioml.eval
@@ -182,8 +182,8 @@ stages:
       size: 5162
     - path: outputs/radioml/model.pt
       hash: md5
-      md5: 6931dea8147f89f87af4e2a76686f83d
-      size: 580816
+      md5: 81b92a6208f393f9eee8552247f8eef6
+      size: 640818
     - path: quant.py
       hash: md5
       md5: 861ee87e24d388efec8bc21cc3df989e
@@ -265,10 +265,10 @@ stages:
             encoding: learned
             bits: 8
           configuration: original
-          num_layers: 1
+          num_layers: 2
           share_weights: true
           share_norm: false
-          num_heads: 3
+          num_heads: 2
           emb_dim: 96
           expansion_dim: 384
           bits: 8
@@ -278,16 +278,16 @@ stages:
           norm_placement: pre-norm
           dropout: 0.1
         seed: 12
-        tag: quantized
+        tag: sweep1
     outs:
     - path: outputs/radioml/accuracy.yaml
       hash: md5
-      md5: fa51d86b6451af27b95a210e4fcaa004
-      size: 52
+      md5: d01dfe09462df74f1369407a67d17617
+      size: 51
     - path: outputs/radioml/classes.csv
       hash: md5
-      md5: bb3352e2f542868091052976cceb5961
-      size: 964912
+      md5: d1ead74958a989ea67ddd1eb32b03767
+      size: 966313
   export:
     cmd: PARTITION=normal bash run.sh python -m radioml.export
     deps:
@@ -317,8 +317,8 @@ stages:
       size: 5162
     - path: outputs/radioml/model.pt
       hash: md5
-      md5: 6931dea8147f89f87af4e2a76686f83d
-      size: 580816
+      md5: 81b92a6208f393f9eee8552247f8eef6
+      size: 640818
     - path: quant.py
       hash: md5
       md5: 861ee87e24d388efec8bc21cc3df989e
@@ -413,10 +413,10 @@ stages:
             encoding: learned
             bits: 8
           configuration: original
-          num_layers: 1
+          num_layers: 2
           share_weights: true
           share_norm: false
-          num_heads: 3
+          num_heads: 2
           emb_dim: 96
           expansion_dim: 384
           bits: 8
@@ -426,7 +426,7 @@ stages:
           norm_placement: pre-norm
           dropout: 0.1
         seed: 12
-        tag: quantized
+        tag: sweep1
     outs:
     - path: outputs/radioml/cls.npy
       hash: md5
@@ -438,11 +438,11 @@ stages:
       size: 8320
     - path: outputs/radioml/model.onnx
       hash: md5
-      md5: 8ae4c54905b74120d6c6920846643268
-      size: 529390
+      md5: af7a45ae26c40859e61995ed04a1c712
+      size: 551675
     - path: outputs/radioml/out.npy
       hash: md5
-      md5: a8dfb62c3dc2d0825ba503432d247eae
+      md5: 5643f73d3709e6bf42d40448b9c22244
       size: 224
   streamline:
     cmd: PARTITION=normal bash run.sh onnx-passes -c radioml/passes.yaml -o 
