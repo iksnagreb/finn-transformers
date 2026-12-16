@@ -80,6 +80,7 @@ measure-job:
     - mkdir -p $PIP_CACHE_DIR
     - mkdir -p "$VENV_BASE"
     - export VENV_DIR="$VENV_BASE/measure-${CI_PIPELINE_ID}-${CI_JOB_ID}"
+    - export DEBUG_TENSOR_DUMP_STDOUT=1
     - trap 'deactivate 2>/dev/null || true; rm -rf "$VENV_DIR"' EXIT
     - python3 -m venv "$VENV_DIR"
     - source "$VENV_DIR/bin/activate"
