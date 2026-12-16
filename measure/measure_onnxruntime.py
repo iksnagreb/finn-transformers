@@ -35,6 +35,7 @@ from onnxconverter_common import float16
 os.environ.setdefault("CUDA_MODULE_LOADING", "LAZY")
 
 from measure.latency_throughput_log import latency_throughput
+from measure.debug_tensors import dump_first_sample
 
 
 # Computes the top-k prediction accuracy for probabilities and ground truth labels cls
@@ -341,6 +342,13 @@ def run_inference_ort(
         start_time_inf = time.time()
         outputs = session.run(output_names, feed)
         end_time = time.time()
+        if accuracy_flag and iterations == 0:
+            dump_first_sample(
+                "onnxruntime",
+                feed,
+                dict(zip(output_names, outputs)),
+                yb,
+            )
         # ORT's session.run() blocks until GPU work is done and results are
         # copied back to CPU, so no explicit CUDA sync is needed here.
         end_time_sync = time.time()

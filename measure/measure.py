@@ -21,6 +21,7 @@ import onnxruntime as ort
 import dvc.api
 from vision.model import Model
 from measure.latency_throughput_log import latency_throughput
+from measure.debug_tensors import dump_first_sample
 from dvclive import Live
 from torchvision import datasets, transforms
 
@@ -373,7 +374,7 @@ def build_tensorrt_engine(onnx_model_path, test_loader, batch_size, input_info=N
         opt_bs = batch_size
         max_bs = batch_size
         
-    logger = trt.Logger(trt.Logger.VERBOSE)
+    logger = trt.Logger(trt.Logger.INTERNAL_ERROR)
     builder = trt.Builder(logger)
 
     network = builder.create_network(1 << int(trt.NetworkDefinitionCreationFlag.EXPLICIT_BATCH))
@@ -532,6 +533,16 @@ def run_inference(context, test_loader, device_input, device_output, device_atte
             output = next(iter(device_outputs.values())).cpu().numpy()
 
         end_time_datatransfer = time.time() 
+
+        if accuracy_flag and iterations == 0:
+            debug_inputs = {input_info[0]["name"]: device_input}
+            if device_attention_mask is not None:
+                debug_inputs[input_info[1]["name"]] = device_attention_mask
+            if device_token_type is not None:
+                debug_inputs[input_info[2]["name"]] = device_token_type
+            dump_first_sample(
+                "tensorrt", debug_inputs, device_outputs, yb
+            )
         
         latency = end_time - start_time_inference  
         latency_synchronize = end_time - start_time_synchronize  

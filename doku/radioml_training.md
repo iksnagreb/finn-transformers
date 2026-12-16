@@ -13,8 +13,6 @@ Was schägst du als ersten parameter sweep vor, um die Modelle zu verkleinern? (
 
 - shared weights & individual layers -> for the 'L2-E96-H2' model, the accuracy was better with weight sharing 
 - 4bit variante (und 2,3,5,6,7), kleine modelle -> 0.78 accuracy
-  - lets do this. how do I train the L2-E96-H2' model with lower bit width? and can I try using more bits for the emb and cls?  
- Prepare some experiments, that I can run as a sweep
 - conformer, andere blocks & convolutions, mlps
 - Qonnx exportieren, testen mit jetson
 - emb & cls mehr bits, dazwischen weniger
@@ -163,7 +161,9 @@ Dann tabelle mit accuracy & experiment name column erstellen
 
 - no convolution model sweep1-L2-E96-H2, exp name: ci-168575-659291
 - one convolution model: training in 8888 bit version is running -> not working as well
-- one convolution model: try smaller convolution (k=7, similar accuracy)
+- one convolution model: try smaller convolution (k=7, similar accuracy) -> not working
+- one convolution model: null bits for conv -> is working but with low accuracy (4% instead of 49%, 1 epoch)
+
 
 
 
