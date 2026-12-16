@@ -162,11 +162,9 @@ Dann tabelle mit accuracy & experiment name column erstellen
 -> new try: on every layer 8 bits
 
 - no convolution model sweep1-L2-E96-H2, exp name: ci-168575-659291
-- one convolution model: training in 8888 bit version is running
+- one convolution model: training in 8888 bit version is running -> not working as well
+- one convolution model: try smaller convolution (k=7, similar accuracy)
 
 
 
 
-
-Todo: 
-alle summary plots erstellen (nach training)
