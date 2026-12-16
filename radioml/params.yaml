@@ -50,7 +50,8 @@ model:
   # pre-defined configuration or a list of individual layer configurations
   configuration:
   - attention
-  - conv
+  - conv:
+      bits: null
   - mlp
   # Number of layers, i.e., stacked repetitions of the encoder configuration
   # above
@@ -125,7 +126,7 @@ dataset:
   - 2
 train:
   # Number of training epochs to run
-  epochs: 60
+  epochs: 1
   # Batch size for training
   batch_size: 512
   # Optimizer configuration
