@@ -1,5 +1,5 @@
 # Experiment tag to help with aggregating and filtering experiment sweeps
-tag: sweep1
+tag: sweep4
 # Global seed to make evaluation reproducible
 seed: 12
 # Model hyperparameters: ...
@@ -48,7 +48,16 @@ model:
     bits: 8
   # List of layers configuring the encoder stack: Either a string referring to a
   # pre-defined configuration or a list of individual layer configurations
-  configuration: original
+  configuration:
+  - attention
+  - conv:
+      kernel_size:
+      - 1
+      - 15
+      padding:
+      - 0
+      - 7
+  - mlp
   # Number of layers, i.e., stacked repetitions of the encoder configuration
   # above
   num_layers: 2
@@ -68,7 +77,7 @@ model:
   expansion_dim: 384
   # Number of quantization bits for weights and activations (for all
   # intermediate layers), null means no quantization
-  bits: 8
+  bits: 6
   # Number of quantization bits for weights and activations of the
   # output classification layer, null means no quantization
   cls_bits: 8

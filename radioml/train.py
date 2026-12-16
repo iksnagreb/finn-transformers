@@ -190,6 +190,9 @@ if __name__ == "__main__":
         f"_norm{int(cfg.get('share_norm', True))}"
         f"_X{cfg['expansion_dim']}"
         f"_bits{cfg.get('bits')}"
+        f"_e{cfg.get('embedding', {}).get('bits')}"
+        f"p{cfg.get('positional', {}).get('bits')}"
+        f"c{cfg.get('cls_bits')}"
         f"_{params.get('tag', 'notag')}"
     )
     # TensorBoard root directory: Can be overwritten via TB_LOGDIR, e.g., to an
