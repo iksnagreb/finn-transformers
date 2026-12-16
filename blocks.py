@@ -439,7 +439,7 @@ class Conv(torch.nn.Module):
             # defined above
             ACTIVATIONS[activation](),
             # Insert optional activation quantizer if enabled
-            *([QuantIdentity(bit_width=bits, signed=False)] if bits else []),
+            *([QuantIdentity(bit_width=bits, signed=True)] if bits else []),   # signed=True 
             # Second quantized pointwise convolution to the embedding dimension
             LazyQuantConv2d(
                 emb_dim, bias=bias, kernel_size=(1, 1), **weight_quant

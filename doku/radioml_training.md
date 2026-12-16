@@ -168,3 +168,5 @@ Dann tabelle mit accuracy & experiment name column erstellen
 
 
 
+-> signed
+-> tensorrt bit8
