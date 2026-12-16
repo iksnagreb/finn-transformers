@@ -77,7 +77,7 @@ model:
   expansion_dim: 384
   # Number of quantization bits for weights and activations (for all
   # intermediate layers), null means no quantization
-  bits: 6
+  bits: 8
   # Number of quantization bits for weights and activations of the
   # output classification layer, null means no quantization
   cls_bits: 8
@@ -131,7 +131,7 @@ dataset:
   - 2
 train:
   # Number of training epochs to run
-  epochs: 60
+  epochs: 1
   # Batch size for training
   batch_size: 512
   # Optimizer configuration

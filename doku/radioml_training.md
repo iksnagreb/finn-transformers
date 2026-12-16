@@ -153,10 +153,20 @@ Todo:
 
 auf jetson laufen lassen: was ist der Zeitliche unterschied zwischen (Quantisierung und Model bei allen sonst gleich)
 - no convolution model (e8p8m6c8)
-- one convolution (att-conv15-mlp) -> running (ac446ec9286c920ca63c9eb793a12a36caa72fb5)
+- one convolution (att-conv15-mlp) -> running (ac446ec9286c920ca63c9eb793a12a36caa72fb5) didnt work
 - two convolution (sweep4-L2-E96-H2-e8p8m6c8-att-conv15-conv15-mlp)
 
 
 Dann tabelle mit accuracy & experiment name column erstellen
 
 -> new try: on every layer 8 bits
+
+- no convolution model sweep1-L2-E96-H2, exp name: ci-168575-659291
+- one convolution model: training in 8888 bit version is running
+
+
+
+
+
+Todo: 
+alle summary plots erstellen (nach training)
