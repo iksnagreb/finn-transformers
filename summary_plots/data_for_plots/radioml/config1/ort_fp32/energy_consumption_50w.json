@@ -1,0 +1,4643 @@
+[
+  {
+    "timestamp": "2026-12-03T21:37:41",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:41",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:41",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:42",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:42",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:42",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:43",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:43",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:43",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:44",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:44",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:44",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:45",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:45",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:45",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:46",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:46",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:46",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:47",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:47",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:47",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:48",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:48",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:48",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:49",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:49",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:49",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:50",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 1,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:37:50",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 1,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:37:50",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 1,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:37:51",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:51",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:51",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:52",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:52",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:52",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:53",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:53",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:53",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:54",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:54",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:54",
+    "type": "vin_sys_5v0_current",
+    "value": 4622,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:55",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:55",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:55",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:56",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:56",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:56",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:57",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:57",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:57",
+    "type": "vin_sys_5v0_current",
+    "value": 4622,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:58",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:58",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:58",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:59",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:59",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:37:59",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:00",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:00",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:00",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:01",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:01",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:01",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:02",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:02",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:02",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:03",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:03",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:03",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:04",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:04",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:04",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:05",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:05",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:05",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:06",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:06",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:06",
+    "type": "vin_sys_5v0_current",
+    "value": 4622,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:07",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:07",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:07",
+    "type": "vin_sys_5v0_current",
+    "value": 4622,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:08",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:08",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:08",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:09",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:09",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:09",
+    "type": "vin_sys_5v0_current",
+    "value": 4622,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:10",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:10",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:10",
+    "type": "vin_sys_5v0_current",
+    "value": 4622,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:11",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:11",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:11",
+    "type": "vin_sys_5v0_current",
+    "value": 4622,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:12",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:12",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:12",
+    "type": "vin_sys_5v0_current",
+    "value": 4622,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:13",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:13",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:13",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:14",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:14",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:14",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:15",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:15",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:15",
+    "type": "vin_sys_5v0_current",
+    "value": 4622,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:16",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:16",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:16",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:17",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:17",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:17",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:18",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:18",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:18",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:19",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:19",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:19",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:20",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:20",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:20",
+    "type": "vin_sys_5v0_current",
+    "value": 4622,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:21",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:21",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:21",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:22",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:22",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:22",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:23",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:23",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:23",
+    "type": "vin_sys_5v0_current",
+    "value": 4622,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:24",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:24",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:24",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:25",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:25",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:25",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:26",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:26",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:26",
+    "type": "vin_sys_5v0_current",
+    "value": 4622,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:27",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:27",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:27",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:28",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:28",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:28",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:29",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:29",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:29",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:30",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:30",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:30",
+    "type": "vin_sys_5v0_current",
+    "value": 4622,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:31",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:31",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:31",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:32",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:32",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:32",
+    "type": "vin_sys_5v0_current",
+    "value": 4622,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:33",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:33",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:33",
+    "type": "vin_sys_5v0_current",
+    "value": 4622,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:34",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:34",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:34",
+    "type": "vin_sys_5v0_current",
+    "value": 4622,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:35",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:35",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:35",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:36",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:36",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:36",
+    "type": "vin_sys_5v0_current",
+    "value": 4622,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:37",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:37",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:37",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:38",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:38",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:38",
+    "type": "vin_sys_5v0_current",
+    "value": 4622,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:39",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:39",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:39",
+    "type": "vin_sys_5v0_current",
+    "value": 4622,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:40",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:40",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:40",
+    "type": "vin_sys_5v0_current",
+    "value": 4629,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:41",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:41",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:41",
+    "type": "vin_sys_5v0_current",
+    "value": 4622,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:42",
+    "type": "vdd_gpu_soc_current",
+    "value": 4798,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:42",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:42",
+    "type": "vin_sys_5v0_current",
+    "value": 4622,
+    "batch_size": 1,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:44",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:44",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:44",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:45",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:45",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:45",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:46",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:46",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:46",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:47",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:47",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:47",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:48",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:48",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:48",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:49",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:49",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:49",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:50",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:50",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:50",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:51",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:51",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:51",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:52",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:52",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:52",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:53",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:53",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:53",
+    "type": "vin_sys_5v0_current",
+    "value": 4327,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:54",
+    "type": "vdd_gpu_soc_current",
+    "value": 5197,
+    "batch_size": 2,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:38:54",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 2,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:38:54",
+    "type": "vin_sys_5v0_current",
+    "value": 4730,
+    "batch_size": 2,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:38:55",
+    "type": "vdd_gpu_soc_current",
+    "value": 5197,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:55",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:55",
+    "type": "vin_sys_5v0_current",
+    "value": 4730,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:56",
+    "type": "vdd_gpu_soc_current",
+    "value": 5197,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:56",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:56",
+    "type": "vin_sys_5v0_current",
+    "value": 4730,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:57",
+    "type": "vdd_gpu_soc_current",
+    "value": 5197,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:57",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:57",
+    "type": "vin_sys_5v0_current",
+    "value": 4730,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:58",
+    "type": "vdd_gpu_soc_current",
+    "value": 5197,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:58",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:58",
+    "type": "vin_sys_5v0_current",
+    "value": 4730,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:59",
+    "type": "vdd_gpu_soc_current",
+    "value": 5197,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:59",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:38:59",
+    "type": "vin_sys_5v0_current",
+    "value": 4730,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:00",
+    "type": "vdd_gpu_soc_current",
+    "value": 5197,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:00",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:00",
+    "type": "vin_sys_5v0_current",
+    "value": 4830,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:01",
+    "type": "vdd_gpu_soc_current",
+    "value": 5197,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:01",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:01",
+    "type": "vin_sys_5v0_current",
+    "value": 4730,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:02",
+    "type": "vdd_gpu_soc_current",
+    "value": 5197,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:02",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:02",
+    "type": "vin_sys_5v0_current",
+    "value": 4830,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:03",
+    "type": "vdd_gpu_soc_current",
+    "value": 5197,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:03",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:03",
+    "type": "vin_sys_5v0_current",
+    "value": 4730,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:04",
+    "type": "vdd_gpu_soc_current",
+    "value": 5197,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:04",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:04",
+    "type": "vin_sys_5v0_current",
+    "value": 4830,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:05",
+    "type": "vdd_gpu_soc_current",
+    "value": 5197,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:05",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:05",
+    "type": "vin_sys_5v0_current",
+    "value": 4730,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:06",
+    "type": "vdd_gpu_soc_current",
+    "value": 5197,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:06",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:06",
+    "type": "vin_sys_5v0_current",
+    "value": 4730,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:07",
+    "type": "vdd_gpu_soc_current",
+    "value": 5197,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:07",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:07",
+    "type": "vin_sys_5v0_current",
+    "value": 4730,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:08",
+    "type": "vdd_gpu_soc_current",
+    "value": 5197,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:08",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:08",
+    "type": "vin_sys_5v0_current",
+    "value": 4730,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:09",
+    "type": "vdd_gpu_soc_current",
+    "value": 5197,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:09",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:09",
+    "type": "vin_sys_5v0_current",
+    "value": 4730,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:10",
+    "type": "vdd_gpu_soc_current",
+    "value": 5197,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:10",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:10",
+    "type": "vin_sys_5v0_current",
+    "value": 4730,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:11",
+    "type": "vdd_gpu_soc_current",
+    "value": 5197,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:11",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:11",
+    "type": "vin_sys_5v0_current",
+    "value": 4730,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:12",
+    "type": "vdd_gpu_soc_current",
+    "value": 5197,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:12",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:12",
+    "type": "vin_sys_5v0_current",
+    "value": 4730,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:13",
+    "type": "vdd_gpu_soc_current",
+    "value": 5197,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:13",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:13",
+    "type": "vin_sys_5v0_current",
+    "value": 4830,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:14",
+    "type": "vdd_gpu_soc_current",
+    "value": 5197,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:14",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:14",
+    "type": "vin_sys_5v0_current",
+    "value": 4730,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:15",
+    "type": "vdd_gpu_soc_current",
+    "value": 5197,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:15",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:15",
+    "type": "vin_sys_5v0_current",
+    "value": 4730,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:16",
+    "type": "vdd_gpu_soc_current",
+    "value": 5197,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:16",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:16",
+    "type": "vin_sys_5v0_current",
+    "value": 4730,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:17",
+    "type": "vdd_gpu_soc_current",
+    "value": 5197,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:17",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:17",
+    "type": "vin_sys_5v0_current",
+    "value": 4730,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:18",
+    "type": "vdd_gpu_soc_current",
+    "value": 5197,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:18",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:18",
+    "type": "vin_sys_5v0_current",
+    "value": 4830,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:19",
+    "type": "vdd_gpu_soc_current",
+    "value": 5197,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:19",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:19",
+    "type": "vin_sys_5v0_current",
+    "value": 4730,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:20",
+    "type": "vdd_gpu_soc_current",
+    "value": 5197,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:20",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:20",
+    "type": "vin_sys_5v0_current",
+    "value": 4730,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:21",
+    "type": "vdd_gpu_soc_current",
+    "value": 5197,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:21",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:21",
+    "type": "vin_sys_5v0_current",
+    "value": 4730,
+    "batch_size": 2,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:23",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:23",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:23",
+    "type": "vin_sys_5v0_current",
+    "value": 4327,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:24",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:24",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:24",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:25",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:25",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:25",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:26",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:26",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:26",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:27",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:27",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:27",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:28",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:28",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:28",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:29",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:29",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:29",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:30",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:30",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:30",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:31",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:31",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:31",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:32",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:32",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:32",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:33",
+    "type": "vdd_gpu_soc_current",
+    "value": 5597,
+    "batch_size": 4,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:39:33",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 4,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:39:33",
+    "type": "vin_sys_5v0_current",
+    "value": 4830,
+    "batch_size": 4,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:39:34",
+    "type": "vdd_gpu_soc_current",
+    "value": 5597,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:34",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:34",
+    "type": "vin_sys_5v0_current",
+    "value": 4931,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:35",
+    "type": "vdd_gpu_soc_current",
+    "value": 5597,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:35",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:35",
+    "type": "vin_sys_5v0_current",
+    "value": 4931,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:36",
+    "type": "vdd_gpu_soc_current",
+    "value": 5597,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:36",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:36",
+    "type": "vin_sys_5v0_current",
+    "value": 4931,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:37",
+    "type": "vdd_gpu_soc_current",
+    "value": 5597,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:37",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:37",
+    "type": "vin_sys_5v0_current",
+    "value": 4931,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:38",
+    "type": "vdd_gpu_soc_current",
+    "value": 5597,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:38",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:38",
+    "type": "vin_sys_5v0_current",
+    "value": 4931,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:39",
+    "type": "vdd_gpu_soc_current",
+    "value": 5597,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:39",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:39",
+    "type": "vin_sys_5v0_current",
+    "value": 4931,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:40",
+    "type": "vdd_gpu_soc_current",
+    "value": 5597,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:40",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:40",
+    "type": "vin_sys_5v0_current",
+    "value": 4931,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:41",
+    "type": "vdd_gpu_soc_current",
+    "value": 5597,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:41",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:41",
+    "type": "vin_sys_5v0_current",
+    "value": 4931,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:42",
+    "type": "vdd_gpu_soc_current",
+    "value": 5597,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:42",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:42",
+    "type": "vin_sys_5v0_current",
+    "value": 4931,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:43",
+    "type": "vdd_gpu_soc_current",
+    "value": 5597,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:43",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:43",
+    "type": "vin_sys_5v0_current",
+    "value": 4931,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:44",
+    "type": "vdd_gpu_soc_current",
+    "value": 5597,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:44",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:44",
+    "type": "vin_sys_5v0_current",
+    "value": 4931,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:45",
+    "type": "vdd_gpu_soc_current",
+    "value": 5597,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:45",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:45",
+    "type": "vin_sys_5v0_current",
+    "value": 4931,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:46",
+    "type": "vdd_gpu_soc_current",
+    "value": 5597,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:46",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:46",
+    "type": "vin_sys_5v0_current",
+    "value": 4931,
+    "batch_size": 4,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:48",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:48",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:48",
+    "type": "vin_sys_5v0_current",
+    "value": 4327,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:49",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:49",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:49",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:50",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:50",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:50",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:51",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:51",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:51",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:52",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:52",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:52",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:53",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:53",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:53",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:54",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:54",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:54",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:55",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:55",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:55",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:56",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:56",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:56",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:57",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 8,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:39:57",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 8,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:39:57",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 8,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:39:58",
+    "type": "vdd_gpu_soc_current",
+    "value": 5997,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:58",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:58",
+    "type": "vin_sys_5v0_current",
+    "value": 4931,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:59",
+    "type": "vdd_gpu_soc_current",
+    "value": 6397,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:59",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:39:59",
+    "type": "vin_sys_5v0_current",
+    "value": 5032,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:00",
+    "type": "vdd_gpu_soc_current",
+    "value": 6397,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:00",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:00",
+    "type": "vin_sys_5v0_current",
+    "value": 5032,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:01",
+    "type": "vdd_gpu_soc_current",
+    "value": 6397,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:01",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:01",
+    "type": "vin_sys_5v0_current",
+    "value": 5032,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:02",
+    "type": "vdd_gpu_soc_current",
+    "value": 6397,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:02",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:02",
+    "type": "vin_sys_5v0_current",
+    "value": 5032,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:03",
+    "type": "vdd_gpu_soc_current",
+    "value": 6397,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:03",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:03",
+    "type": "vin_sys_5v0_current",
+    "value": 5032,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:04",
+    "type": "vdd_gpu_soc_current",
+    "value": 6397,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:04",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:04",
+    "type": "vin_sys_5v0_current",
+    "value": 5032,
+    "batch_size": 8,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:06",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:06",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:06",
+    "type": "vin_sys_5v0_current",
+    "value": 4327,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:07",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:07",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:07",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:08",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:08",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:08",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:09",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:09",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:09",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:10",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:10",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:10",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:11",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:11",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:11",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:12",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:12",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:12",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:13",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:13",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:13",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:14",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:14",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:14",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:15",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 16,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:40:15",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 16,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:40:15",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 16,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:40:16",
+    "type": "vdd_gpu_soc_current",
+    "value": 7197,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:16",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:16",
+    "type": "vin_sys_5v0_current",
+    "value": 5233,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:17",
+    "type": "vdd_gpu_soc_current",
+    "value": 7596,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:17",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:17",
+    "type": "vin_sys_5v0_current",
+    "value": 5333,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:18",
+    "type": "vdd_gpu_soc_current",
+    "value": 7596,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:18",
+    "type": "vdd_cpu_cv_current",
+    "value": 1200,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:18",
+    "type": "vin_sys_5v0_current",
+    "value": 5434,
+    "batch_size": 16,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:20",
+    "type": "vdd_gpu_soc_current",
+    "value": 4000,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:20",
+    "type": "vdd_cpu_cv_current",
+    "value": 800,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:20",
+    "type": "vin_sys_5v0_current",
+    "value": 4327,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:21",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:21",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:21",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:22",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:22",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:22",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:23",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:23",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:23",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:24",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:24",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:24",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:25",
+    "type": "vdd_gpu_soc_current",
+    "value": 4000,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:25",
+    "type": "vdd_cpu_cv_current",
+    "value": 800,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:25",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:26",
+    "type": "vdd_gpu_soc_current",
+    "value": 4000,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:26",
+    "type": "vdd_cpu_cv_current",
+    "value": 800,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:26",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:27",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:27",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:27",
+    "type": "vin_sys_5v0_current",
+    "value": 4327,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:28",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:28",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:28",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:29",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 32,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:40:29",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 32,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:40:29",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 32,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:40:30",
+    "type": "vdd_gpu_soc_current",
+    "value": 9196,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:30",
+    "type": "vdd_cpu_cv_current",
+    "value": 1199,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:30",
+    "type": "vin_sys_5v0_current",
+    "value": 6038,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:31",
+    "type": "vdd_gpu_soc_current",
+    "value": 10000,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:31",
+    "type": "vdd_cpu_cv_current",
+    "value": 1200,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:31",
+    "type": "vin_sys_5v0_current",
+    "value": 6239,
+    "batch_size": 32,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:32",
+    "type": "vdd_gpu_soc_current",
+    "value": 4398,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:32",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:32",
+    "type": "vin_sys_5v0_current",
+    "value": 4428,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:33",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:33",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:33",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:34",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:34",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:34",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:35",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:35",
+    "type": "vdd_cpu_cv_current",
+    "value": 800,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:35",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:36",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:36",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:36",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:37",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:37",
+    "type": "vdd_cpu_cv_current",
+    "value": 800,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:37",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:38",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:38",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:38",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:39",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:39",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:39",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:40",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:40",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:40",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:41",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:41",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:41",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 64,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:42",
+    "type": "vdd_gpu_soc_current",
+    "value": 11995,
+    "batch_size": 64,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:40:42",
+    "type": "vdd_cpu_cv_current",
+    "value": 1200,
+    "batch_size": 64,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:40:42",
+    "type": "vin_sys_5v0_current",
+    "value": 7145,
+    "batch_size": 64,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:40:44",
+    "type": "vdd_gpu_soc_current",
+    "value": 4398,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:44",
+    "type": "vdd_cpu_cv_current",
+    "value": 800,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:44",
+    "type": "vin_sys_5v0_current",
+    "value": 4428,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:45",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:45",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:45",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:46",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:46",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:46",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:47",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:47",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:47",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:48",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:48",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:48",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:49",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:49",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:49",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:50",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:50",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:50",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:51",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:51",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:51",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:52",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:52",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:52",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:53",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:53",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:53",
+    "type": "vin_sys_5v0_current",
+    "value": 4327,
+    "batch_size": 128,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:54",
+    "type": "vdd_gpu_soc_current",
+    "value": 13594,
+    "batch_size": 128,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:40:54",
+    "type": "vdd_cpu_cv_current",
+    "value": 1200,
+    "batch_size": 128,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:40:54",
+    "type": "vin_sys_5v0_current",
+    "value": 8164,
+    "batch_size": 128,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:40:56",
+    "type": "vdd_gpu_soc_current",
+    "value": 4398,
+    "batch_size": 256,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:56",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 256,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:56",
+    "type": "vin_sys_5v0_current",
+    "value": 4528,
+    "batch_size": 256,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:57",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 256,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:57",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 256,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:57",
+    "type": "vin_sys_5v0_current",
+    "value": 4220,
+    "batch_size": 256,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:58",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 256,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:58",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 256,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:58",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 256,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:59",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 256,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:59",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 256,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:40:59",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 256,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:00",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 256,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:00",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 256,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:00",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 256,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:01",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 256,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:01",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 256,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:01",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 256,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:02",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 256,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:02",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 256,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:02",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 256,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:03",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 256,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:03",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 256,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:03",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 256,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:04",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 256,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:04",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 256,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:04",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 256,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:05",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 256,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:41:05",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 256,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:41:05",
+    "type": "vin_sys_5v0_current",
+    "value": 4327,
+    "batch_size": 256,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:41:06",
+    "type": "vdd_gpu_soc_current",
+    "value": 14794,
+    "batch_size": 256,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:41:06",
+    "type": "vdd_cpu_cv_current",
+    "value": 800,
+    "batch_size": 256,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:41:06",
+    "type": "vin_sys_5v0_current",
+    "value": 8668,
+    "batch_size": 256,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:41:07",
+    "type": "vdd_gpu_soc_current",
+    "value": 4800,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:07",
+    "type": "vdd_cpu_cv_current",
+    "value": 800,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:07",
+    "type": "vin_sys_5v0_current",
+    "value": 4528,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:08",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:08",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:08",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:09",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:09",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:09",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:10",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:10",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:10",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:11",
+    "type": "vdd_gpu_soc_current",
+    "value": 4000,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:11",
+    "type": "vdd_cpu_cv_current",
+    "value": 800,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:11",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:12",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:12",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:12",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:13",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:13",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:13",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:14",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:14",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:14",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:15",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:15",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:15",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:16",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:16",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:16",
+    "type": "vin_sys_5v0_current",
+    "value": 4327,
+    "batch_size": 512,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:17",
+    "type": "vdd_gpu_soc_current",
+    "value": 15193,
+    "batch_size": 512,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:41:17",
+    "type": "vdd_cpu_cv_current",
+    "value": 800,
+    "batch_size": 512,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:41:17",
+    "type": "vin_sys_5v0_current",
+    "value": 8870,
+    "batch_size": 512,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:41:19",
+    "type": "vdd_gpu_soc_current",
+    "value": 4800,
+    "batch_size": 1024,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:19",
+    "type": "vdd_cpu_cv_current",
+    "value": 800,
+    "batch_size": 1024,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:19",
+    "type": "vin_sys_5v0_current",
+    "value": 4521,
+    "batch_size": 1024,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:20",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 1024,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:20",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 1024,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:20",
+    "type": "vin_sys_5v0_current",
+    "value": 4220,
+    "batch_size": 1024,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:21",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 1024,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:21",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 1024,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:21",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 1024,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:22",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 1024,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:22",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 1024,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:22",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 1024,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:23",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 1024,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:23",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 1024,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:23",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 1024,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:24",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 1024,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:24",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 1024,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:24",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 1024,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:25",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 1024,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:25",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 1024,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:25",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 1024,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:26",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 1024,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:26",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 1024,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:26",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 1024,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:27",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 1024,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:27",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 1024,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:27",
+    "type": "vin_sys_5v0_current",
+    "value": 4226,
+    "batch_size": 1024,
+    "bar_start_end": false
+  },
+  {
+    "timestamp": "2026-12-03T21:41:28",
+    "type": "vdd_gpu_soc_current",
+    "value": 3998,
+    "batch_size": 1024,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:41:28",
+    "type": "vdd_cpu_cv_current",
+    "value": 799,
+    "batch_size": 1024,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:41:28",
+    "type": "vin_sys_5v0_current",
+    "value": 4327,
+    "batch_size": 1024,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:41:29",
+    "type": "vdd_gpu_soc_current",
+    "value": 15200,
+    "batch_size": 1024,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:41:29",
+    "type": "vdd_cpu_cv_current",
+    "value": 800,
+    "batch_size": 1024,
+    "bar_start_end": true
+  },
+  {
+    "timestamp": "2026-12-03T21:41:29",
+    "type": "vin_sys_5v0_current",
+    "value": 8971,
+    "batch_size": 1024,
+    "bar_start_end": true
+  }
+]

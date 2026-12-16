@@ -158,6 +158,36 @@ EXPERIMENTS = {
 	"ci-164960-646729": {"task": "language", "model": "config3", "power": "15w", "mode": ("int8", "ort_int8")},
 	"ci-164911-646442": {"task": "language", "model": "config3", "power": "30w", "mode": ("int8", "ort_int8")},
 	"ci-164944-646619": {"task": "language", "model": "config3", "power": "50w", "mode": ("int8", "ort_int8")},
+	# radioml: config1 (num_layers=1, num_heads=3, emb_dim=96)
+	"ci-167184-653876": {"task": "radioml", "model": "config1", "power": "15w", "mode": ("fp16", "ort_fp16")},
+	"ci-167342-654690": {"task": "radioml", "model": "config1", "power": "30w", "mode": ("fp16", "ort_fp16")},
+	"ci-167617-655633": {"task": "radioml", "model": "config1", "power": "50w", "mode": ("fp16", "ort_fp16")},
+	"ci-167207-653944": {"task": "radioml", "model": "config1", "power": "15w", "mode": ("fp32", "ort_fp32")},
+	"ci-167367-654772": {"task": "radioml", "model": "config1", "power": "30w", "mode": ("fp32", "ort_fp32")},
+	"ci-167615-655629": {"task": "radioml", "model": "config1", "power": "50w", "mode": ("fp32", "ort_fp32")},
+	"ci-168407-658804": {"task": "radioml", "model": "config1", "power": "15w", "mode": ("int8", "ort_int8")},
+	"ci-168426-658873": {"task": "radioml", "model": "config1", "power": "30w", "mode": ("int8", "ort_int8")},
+	"ci-167746-656233": {"task": "radioml", "model": "config1", "power": "50w", "mode": ("int8", "ort_int8")},
+	# radioml: config2 (num_layers=3, num_heads=3, emb_dim=192), trained CEG
+	"ci-165241-647646": {"task": "radioml", "model": "config2", "power": "15w", "mode": ("fp16", "ort_fp16")},
+	"ci-165437-648251": {"task": "radioml", "model": "config2", "power": "30w", "mode": ("fp16", "ort_fp16")},
+	"ci-165312-647888": {"task": "radioml", "model": "config2", "power": "50w", "mode": ("fp16", "ort_fp16")},
+	"ci-165273-647759": {"task": "radioml", "model": "config2", "power": "15w", "mode": ("fp32", "ort_fp32")},
+	"ci-165440-648255": {"task": "radioml", "model": "config2", "power": "30w", "mode": ("fp32", "ort_fp32")},
+	"ci-165308-647881": {"task": "radioml", "model": "config2", "power": "50w", "mode": ("fp32", "ort_fp32")},
+	"ci-166324-650885": {"task": "radioml", "model": "config2", "power": "15w", "mode": ("int8", "ort_int8")},
+	"ci-165455-648308": {"task": "radioml", "model": "config2", "power": "30w", "mode": ("int8", "ort_int8")},
+	"ci-165479-648415": {"task": "radioml", "model": "config2", "power": "50w", "mode": ("int8", "ort_int8")},
+	# radioml: config3 (num_layers=6, num_heads=6, emb_dim=384), trained
+	"ci-167056-653468": {"task": "radioml", "model": "config3", "power": "15w", "mode": ("fp16", "ort_fp16")},
+	"ci-166984-653129": {"task": "radioml", "model": "config3", "power": "30w", "mode": ("fp16", "ort_fp16")},
+	"ci-167013-653291": {"task": "radioml", "model": "config3", "power": "50w", "mode": ("fp16", "ort_fp16")},
+	"ci-167036-653377": {"task": "radioml", "model": "config3", "power": "15w", "mode": ("fp32", "ort_fp32")},
+	"ci-166945-652963": {"task": "radioml", "model": "config3", "power": "30w", "mode": ("fp32", "ort_fp32")},
+	"ci-167015-653294": {"task": "radioml", "model": "config3", "power": "50w", "mode": ("fp32", "ort_fp32")},
+	"ci-166769-652327": {"task": "radioml", "model": "config3", "power": "15w", "mode": ("int8", "ort_int8")},
+	"ci-166845-652617": {"task": "radioml", "model": "config3", "power": "30w", "mode": ("int8", "ort_int8")},
+	"ci-166783-652365": {"task": "radioml", "model": "config3", "power": "50w", "mode": ("int8", "ort_int8")},
 }
 
 

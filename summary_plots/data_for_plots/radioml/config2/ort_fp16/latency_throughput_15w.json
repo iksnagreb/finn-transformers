@@ -1,0 +1,57 @@
+[
+  {
+    "batch_size": 1,
+    "latency_total": 3.320730996131897,
+    "throughput_images_per_s": 300.823424714676
+  },
+  {
+    "batch_size": 2,
+    "latency_total": 3.5114620685577393,
+    "throughput_images_per_s": 569.0099640342308
+  },
+  {
+    "batch_size": 4,
+    "latency_total": 3.693687629699707,
+    "throughput_images_per_s": 1081.907431187717
+  },
+  {
+    "batch_size": 8,
+    "latency_total": 5.237859916687012,
+    "throughput_images_per_s": 1526.2988356574042
+  },
+  {
+    "batch_size": 16,
+    "latency_total": 6.297211456298828,
+    "throughput_images_per_s": 2539.3656393031406
+  },
+  {
+    "batch_size": 32,
+    "latency_total": 10.73675736402854,
+    "throughput_images_per_s": 2979.370064965543
+  },
+  {
+    "batch_size": 64,
+    "latency_total": 19.825625113951855,
+    "throughput_images_per_s": 3227.451474159151
+  },
+  {
+    "batch_size": 128,
+    "latency_total": 39.54863242613964,
+    "throughput_images_per_s": 3236.1258400312886
+  },
+  {
+    "batch_size": 256,
+    "latency_total": 76.17726692786583,
+    "throughput_images_per_s": 3360.3059504378934
+  },
+  {
+    "batch_size": 512,
+    "latency_total": 151.19647979736328,
+    "throughput_images_per_s": 3386.120448796224
+  },
+  {
+    "batch_size": 1024,
+    "latency_total": 320.9657139248318,
+    "throughput_images_per_s": 3189.7221808805334
+  }
+]

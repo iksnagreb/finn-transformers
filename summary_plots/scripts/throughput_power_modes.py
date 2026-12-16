@@ -38,7 +38,7 @@ TASKS = {
     "radioml": {
         "data_root": DATA_ROOT / "radioml",
         "output_root": OUTPUTS_ROOT / "radioml",
-        "models": (),  # fill in once radioml data is acquired
+        "models": ("config1", "config2", "config3"),
         "quant_modes": ("int8", "ort_int8", "fp16", "ort_fp16", "fp32", "ort_fp32"),
     },
 }

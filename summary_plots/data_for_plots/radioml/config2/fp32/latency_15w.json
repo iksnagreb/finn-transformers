@@ -1,0 +1,167 @@
+[
+    {
+        "batch_size": 1,
+        "type": "inference",
+        "value": 1.9624720096588135
+    },
+    {
+        "batch_size": 1,
+        "type": "synchronize",
+        "value": 0.015226769447326705
+    },
+    {
+        "batch_size": 1,
+        "type": "datatransfer",
+        "value": 0.37748825550079346
+    },
+    {
+        "batch_size": 2,
+        "type": "inference",
+        "value": 2.069374132156372
+    },
+    {
+        "batch_size": 2,
+        "type": "synchronize",
+        "value": 0.016178417205810813
+    },
+    {
+        "batch_size": 2,
+        "type": "datatransfer",
+        "value": 0.3965758800506589
+    },
+    {
+        "batch_size": 4,
+        "type": "inference",
+        "value": 2.180184650421143
+    },
+    {
+        "batch_size": 4,
+        "type": "synchronize",
+        "value": 0.016576671600341708
+    },
+    {
+        "batch_size": 4,
+        "type": "datatransfer",
+        "value": 0.40063467025756827
+    },
+    {
+        "batch_size": 8,
+        "type": "inference",
+        "value": 2.8009931564331056
+    },
+    {
+        "batch_size": 8,
+        "type": "synchronize",
+        "value": 0.016746711730956765
+    },
+    {
+        "batch_size": 8,
+        "type": "datatransfer",
+        "value": 0.40731811523437544
+    },
+    {
+        "batch_size": 16,
+        "type": "inference",
+        "value": 4.476869201660156
+    },
+    {
+        "batch_size": 16,
+        "type": "synchronize",
+        "value": 0.016767501831055576
+    },
+    {
+        "batch_size": 16,
+        "type": "datatransfer",
+        "value": 0.41162719726562447
+    },
+    {
+        "batch_size": 32,
+        "type": "inference",
+        "value": 7.919854842699491
+    },
+    {
+        "batch_size": 32,
+        "type": "synchronize",
+        "value": 0.01744505686637776
+    },
+    {
+        "batch_size": 32,
+        "type": "datatransfer",
+        "value": 0.5559844848437177
+    },
+    {
+        "batch_size": 64,
+        "type": "inference",
+        "value": 14.561853347680508
+    },
+    {
+        "batch_size": 64,
+        "type": "synchronize",
+        "value": 0.018003659370616987
+    },
+    {
+        "batch_size": 64,
+        "type": "datatransfer",
+        "value": 0.5300427094484004
+    },
+    {
+        "batch_size": 128,
+        "type": "inference",
+        "value": 28.69151494441888
+    },
+    {
+        "batch_size": 128,
+        "type": "synchronize",
+        "value": 0.02095638177333825
+    },
+    {
+        "batch_size": 128,
+        "type": "datatransfer",
+        "value": 0.6863306730221517
+    },
+    {
+        "batch_size": 256,
+        "type": "inference",
+        "value": 54.55089838076861
+    },
+    {
+        "batch_size": 256,
+        "type": "synchronize",
+        "value": 0.02485666519555707
+    },
+    {
+        "batch_size": 256,
+        "type": "datatransfer",
+        "value": 0.9736403440817867
+    },
+    {
+        "batch_size": 512,
+        "type": "inference",
+        "value": 107.5926328960218
+    },
+    {
+        "batch_size": 512,
+        "type": "synchronize",
+        "value": 0.027418136596679688
+    },
+    {
+        "batch_size": 512,
+        "type": "datatransfer",
+        "value": 1.5472989333303246
+    },
+    {
+        "batch_size": 1024,
+        "type": "inference",
+        "value": 217.4768182966444
+    },
+    {
+        "batch_size": 1024,
+        "type": "synchronize",
+        "value": 0.027444627549925826
+    },
+    {
+        "batch_size": 1024,
+        "type": "datatransfer",
+        "value": 2.169291178385407
+    }
+]

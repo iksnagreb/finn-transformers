@@ -1,0 +1,57 @@
+[
+    {
+        "batch_size": 1,
+        "throughput_images_per_s": 1107.7412640239347,
+        "throughput_batches_per_s": 1107.7412640239347
+    },
+    {
+        "batch_size": 2,
+        "throughput_images_per_s": 2069.411946736388,
+        "throughput_batches_per_s": 1034.705973368194
+    },
+    {
+        "batch_size": 4,
+        "throughput_images_per_s": 4113.077304166401,
+        "throughput_batches_per_s": 1028.2693260416002
+    },
+    {
+        "batch_size": 8,
+        "throughput_images_per_s": 7925.955699121991,
+        "throughput_batches_per_s": 990.7444623902488
+    },
+    {
+        "batch_size": 16,
+        "throughput_images_per_s": 13532.658319658618,
+        "throughput_batches_per_s": 845.7911449786636
+    },
+    {
+        "batch_size": 32,
+        "throughput_images_per_s": 17580.163188985385,
+        "throughput_batches_per_s": 549.3800996557933
+    },
+    {
+        "batch_size": 64,
+        "throughput_images_per_s": 21461.574327659062,
+        "throughput_batches_per_s": 335.33709886967284
+    },
+    {
+        "batch_size": 128,
+        "throughput_images_per_s": 20923.329698875637,
+        "throughput_batches_per_s": 163.46351327246592
+    },
+    {
+        "batch_size": 256,
+        "throughput_images_per_s": 23402.703160845507,
+        "throughput_batches_per_s": 91.41680922205276
+    },
+    {
+        "batch_size": 512,
+        "throughput_images_per_s": 23754.783049542948,
+        "throughput_batches_per_s": 46.39606064363857
+    },
+    {
+        "batch_size": 1024,
+        "throughput_images_per_s": 22268.20307050643,
+        "throughput_batches_per_s": 21.746292061041437
+    }
+]
